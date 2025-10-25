@@ -155,5 +155,8 @@ export const formatNotificationTitle = (t, notification, includeId) => {
   if (includeId) {
     title += ` [${notification.id}]`;
   }
+  if (notification.attributes.speed) {
+  title += ` - Velocidad: ${formatSpeed(notification.attributes.speed, 'kmh', t)}`;
+  }
   return title;
 };

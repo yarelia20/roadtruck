@@ -50,33 +50,33 @@ const useStyles = makeStyles()((theme) => ({
   },
   link: {
     cursor: 'pointer',
-    color: '#1976d2', // azul estándar de Material UI
+    color: '#3f9c90', // azul estándar de Material UI
   },
   blueButton: {
-    backgroundColor: '#1976d2', // azul principal
+    backgroundColor: '#3f9c90', // azul principal
     color: '#fff',
     '&:hover': {
-      backgroundColor: '#115293', // azul más oscuro al pasar el mouse
+      backgroundColor: '#3f9c90', // azul más oscuro al pasar el mouse
     },
   },
   redButton: {
-  backgroundColor: '#d32f2f',
+  backgroundColor: '#3f9c90',
   color: '#fff',
-  '&:hover': { backgroundColor: '#9a0007' },
+  '&:hover': { backgroundColor: '#f5e7bb' },
   },
   blueTextField: {
     '& label.Mui-focused': {
-      color: '#1976d2',
+      color: '#3f9c90',
     },
     '& .MuiOutlinedInput-root': {
       '& fieldset': {
-        borderColor: '#1976d2',
+        borderColor: '#3f9c90',
       },
       '&:hover fieldset': {
-        borderColor: '#115293',
+        borderColor: '#3f9c90',
       },
       '&.Mui-focused fieldset': {
-        borderColor: '#1976d2',
+        borderColor: '#3f9c90',
       },
     },
   },
@@ -248,7 +248,7 @@ const LoginPage = () => {
                         onClick={() => setShowPassword(!showPassword)}
                         edge="end"
                         size="small"
-                        sx={{ color: '#d32f2f' }}
+                        sx={{ color: '#3f9c90' }}
                       >
                         {showPassword ? <VisibilityOffIcon /> : <VisibilityIcon />}
                       </IconButton>

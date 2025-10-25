@@ -11,7 +11,7 @@ const useStyles = makeStyles()((theme) => ({
   list: {
     height: '100%',
     direction: theme.direction,
-    backgroundColor: '#ffffff',
+    backgroundColor: '#f5e7bb',
   },
   listInner: {
     position: 'relative',

@@ -158,9 +158,11 @@ export const LocalizationProvider = ({ children }) => {
     return (targetLanguage && targetLanguage in languages) ? targetLanguage : null;
   });
 
-  const [localLanguage, setLocalLanguage] = usePersistedState('language', getDefaultLanguage());
+  //const [localLanguage, setLocalLanguage] = usePersistedState('language', getDefaultLanguage());
+  const [localLanguage, setLocalLanguage] = usePersistedState('language', 'es');
 
-  const language = remoteLanguage || localLanguage;
+  //const language = remoteLanguage || localLanguage;
+  const language = 'es';
 
   const direction = /^(ar|he|fa)$/.test(language) ? 'rtl' : 'ltr';
 

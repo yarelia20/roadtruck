@@ -104,7 +104,7 @@ const DeviceRow = ({ devices, index, style }) => {
             secondary: Typography,
           }}
           slotProps={{
-            primary: { noWrap: true, style: { color: '#000000', fontWeight: 600 } },
+            primary: { noWrap: true, style: { color: '#3f9c90', fontWeight: 600 } },
             secondary: { noWrap: true },
           }}
         />
